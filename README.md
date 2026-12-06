@@ -195,7 +195,7 @@ Labs
 
 </details>
 ---
-**7/30/2026** – Started Studyng Security + - Professor Messer
+12/06/2026 – Passed the CompTIA Security+ Exam
 
 
 ## 📁 Projects
@@ -226,5 +226,5 @@ Labs
 - ✅ Pre Security Path
 - ✅ Cyber Security 101
 - ✅ SOC 1 
-- ✅ CompTIA Security+
+- ✅ CompTIA Security+ 
 
